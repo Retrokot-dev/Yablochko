@@ -6,7 +6,7 @@
 
 - **Type:** team project
 - **My role:** snake programming (AI, movement, growth, interaction with obstacles)
-- **Tech stack:** Unity, C#, Git, custom A* implementation
+- **Tech stack:** Unity 2022.3.9f1, C#, Git
 - **Platform:** Windows
 - **License:** MIT
 
@@ -21,7 +21,9 @@ Two modes are available:
 
 ## Demo
 
-[Video demo](LINK_TO_VIDEO)
+<a href="https://www.youtube.com/watch?v=wQA2z5tW974">
+  <img src="img/watch-demo.svg" width="220" alt="Watch demo">
+</a>
 
 ## Screenshots
 
@@ -33,7 +35,7 @@ Two modes are available:
 | ![Game over screen](img/gameover.png) | ![Win screen](img/win.png) |
 | Game over screen | Win screen |
 
-## My part: the snake
+## What I worked on
 
 The snake moves across a tile grid and builds a path to the player on every step. The implementation is split into several small scripts:
 
